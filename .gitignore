@@ -1,0 +1,11 @@
+*.root
+*.so
+*.pcm
+*.d
+*.o
+*.log
+*log.txt
+output_cls.txt
+core
+core.*
+.vscode/
